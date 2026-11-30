@@ -16,10 +16,12 @@ JSON으로만 답한다:
 {{"incidents": [{{
   "type": "security | outage | regulator",
   "summary": "무슨 일인지 한 문장(한국어, 기사에 있는 사실만)",
+  "summary_uz": "같은 내용을 우즈벡어(라틴 문자) 한 문장으로. 회사 이름은 E9pay·Hanpass처럼 라틴 문자로",
   "service_stopped": true | false | null,
   "evidence_title": "근거 기사 제목을 목록에서 글자 그대로 복사",
   "date": "YYYY-MM-DD (그 기사 날짜)"
 }}]}}
+기사 제목 안의 큰따옴표는 JSON 문자열 안에서 \" 로 적는다.
 service_stopped 는 기사 제목에 송금 서비스가 멈췄다고 적혀 있을 때만 true, 아니라고 적혀 있으면 false, 모르면 null.
 
 [뉴스 목록]
