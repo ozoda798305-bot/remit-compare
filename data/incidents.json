@@ -1,11 +1,12 @@
 {
- "scanned_at": "2026-11-30T17:49:53",
+ "scanned_at": "2026-11-30T18:03:07",
  "model": "gemini-3.1-flash-lite",
  "days": 14,
  "incidents": [
   {
    "type": "security",
    "summary": "이나인페이가 해킹을 당해 25억 원의 자금이 탈취되는 사고가 발생했습니다.",
+   "summary_uz": "E9pay xabar qilinishicha, xakerlik hujumiga uchragan va 2,5 milliard von mablag' o'g'irlangan.",
    "service_stopped": null,
    "evidence_title": "[단독]이나인페이 해킹, 25억원 탈취 “최대 규모” - 전자신문",
    "date": "2026-11-27",
@@ -15,7 +16,8 @@
   },
   {
    "type": "regulator",
-   "summary": "이나인페이의 25억 원 해킹 사고와 관련하여 금융감독원이 현장점검에 착수했습니다.",
+   "summary": "이나인페이의 25억 원 자금 유출 사고와 관련하여 금융감독원이 현장점검에 착수했습니다.",
+   "summary_uz": "FSS (Moliya nazorati xizmati) E9pay kompaniyasidagi 2,5 milliard vonlik mablag' yo'qolishi yuzasidan joyida tekshiruv boshladi.",
    "service_stopped": null,
    "evidence_title": "해외송금업체 이나인페이 해킹…25억원 탈취, 금감원 현장점검 - 매일일보",
    "date": "2026-11-27",
