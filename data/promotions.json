@@ -1,21 +1,24 @@
 {
- "scanned_at": "2026-11-30T16:54:43",
- "model": "gemini-3.1-flash-lite",
+ "scanned_at": "2026-11-30T17:49:21",
+ "model": "gemini-3.5-flash",
  "promotions": [],
  "rejected": [
   {
-   "title": "Chuseok bayrami munosabati bilan E9PAY sovg'alari",
+   "title": "추석 맞이 E9pay 현장 방문 이벤트",
    "type": "fee_free",
    "benefit": "현장 등록 시 수수료 없이 송금할 수 있는 기회를 제공합니다.",
    "value_krw": null,
-   "conditions": "2025년 10월 3일~4일(거제), 10월 5일~7일(김해) 현장 방문 및 등록 고객 대상",
-   "new_customer_only": true,
+   "conditions": "2025년 10월 3일~4일(거제도) 또는 5일~7일(김해) 현장 방문하여 등록해야 함.",
+   "new_customer_only": null,
    "uzbekistan": true,
    "valid_until": "2025-10-07",
    "evidence": "Shuningdek, bir necha marta komissiyasiz o‘tkazma qilish imkoniyati ham beriladi.",
+   "period_evidence": "3–4 Oktabr – Kojedo shahri, 5–7 Oktabr – Kimhe shahri",
+   "target_evidence": "yurtdoshlarimizni E9pay ilovasidan ro‘yxatdan o‘tishga yordam berish",
+   "condition_evidence": "Ro‘yxatdan o‘tganlarga",
    "provider": "E9pay",
-   "source_url": "https://t.me/s/e9pay_uzbekistan",
-   "reason": "이미 끝난 혜택"
+   "source_url": "https://t.me/s/e9payuz",
+   "reason": "기간의 근거 글자가 원문에 없음"
   }
  ],
  "errors": [],
