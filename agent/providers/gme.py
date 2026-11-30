@@ -43,6 +43,8 @@ def fetch(amount_krw: int, ctx: dict) -> list[Quote]:
         page.wait_for_timeout(2500)
         st = _box_state(page)
         text = st["text"]
+        if "조회 실패" in text or "Failed to fetch" in text:
+            raise ProviderError("GME 홈페이지 계산기가 '조회 실패'를 표시함(사이트 쪽 오류, 사람이 열어도 같음)")
         if "UZS" not in text or len(st["inputs"]) < 2 or not st["inputs"][1]:
             raise ProviderError(f"GME 화면에서 UZS 견적을 읽지 못함: {text[:200]}")
         fee = to_num(re.search(r"수수료 포함\s*([\d,]+)\s*KRW", text).group(1))

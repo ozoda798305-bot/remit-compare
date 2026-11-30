@@ -29,11 +29,19 @@ def fetch(amount_krw: int, ctx: dict) -> list[Quote]:
               inputs: [...document.querySelectorAll('input')].filter(i => i.offsetParent !== null).map(i => i.value),
               text: document.body.innerText })""")
 
+        def consistent(st, nums):
+            """받는 금액이 화면 환율(1 KRW = x UZS)로 계산한 값과 맞는지. 금액을 바꾼 직전의 옛 숫자를 읽지 않으려는 검사."""
+            m = re.search(r"1\s*KRW\s*=\s*([\d.]+)\s*UZS", st["text"])
+            if not m or len(nums) < 2:
+                return True
+            want = to_num(nums[0]) * float(m.group(1))
+            return abs(to_num(nums[1]) - want) / want < 0.002
+
         def wait_numbers():
             for _ in range(30):  # 받는 금액은 계산 요청이 끝난 뒤에 채워진다
                 st = state()
                 nums = [v for v in st["inputs"] if re.fullmatch(r"[\d,]+", v or "")]
-                if len(nums) >= 2:
+                if len(nums) >= 2 and consistent(st, nums):
                     break
                 page.wait_for_timeout(500)
             return st, nums

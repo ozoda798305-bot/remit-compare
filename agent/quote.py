@@ -14,6 +14,7 @@ class Quote:
     source: str              # 수집 방식과 주소
     kind: str = "live"       # live(실시간 견적) / estimate(공식 기반 추정)
     note: str = ""
+    extra: dict = field(default_factory=dict)  # 총지출 맞춤 여부, 비례 환산 오차, AI 검사 결과 등
     collected_at: str = field(default_factory=lambda: datetime.now().isoformat(timespec="seconds"))
 
     @property

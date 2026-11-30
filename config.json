@@ -1,12 +1,17 @@
 {
   "amount_krw": 1000000,
+  "compare_amounts": [300000, 1000000, 2000000],
   "corridor": "KR->UZ",
   "payout": "card",
   "my_provider": "GME",
-  "sends_per_month": 1,
   "providers": ["hanpass", "e9pay", "gme", "gmoney", "hana"],
   "promo_refresh_hours": 24,
   "site_url": "https://ozoda798305-bot.github.io/remit-compare/",
+  "send_limits": {
+    "_note": "1회 송금 한도. 앱 화면에서 확인한 값(2026-11-30 캡처: docs/앱캡처/). 한도를 넘는 금액은 웹 견적이 나와도 순위에서 뺀다.",
+    "GME": {"max_krw": 1769118, "source": "GME 앱 오류 문구 'Maximum sending amount 1,769,118 KRW'"},
+    "E9pay": {"max_usd": 1600, "source": "E9pay 앱 'O'kazma limiti $1,600'"}
+  },
   "check": {
     "max_above_mid_pct": 0.5,
     "max_below_mid_pct": 10.0,

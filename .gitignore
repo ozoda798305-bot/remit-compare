@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 data/cron.log
 output/
+tests/runs/
+docs/앱캡처/
+.DS_Store

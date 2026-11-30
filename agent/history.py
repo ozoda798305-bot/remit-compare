@@ -6,11 +6,23 @@ FIELDS = ["run_at", "provider", "method", "kind", "total_paid_krw", "received_uz
           "effective_rate", "normalized_uzs", "mid_uzs_per_krw", "ok", "rank"]
 
 
-def load_previous(path: Path) -> dict:
+def _amount(r: dict) -> int:
+    """기록 한 줄의 기준 금액. normalized_uzs = 1원당 솜 × 기준 금액 이므로 되돌려 계산한다."""
+    try:
+        return int(round(float(r["normalized_uzs"]) / float(r["effective_rate"]), -3))
+    except (ValueError, ZeroDivisionError):
+        return 0
+
+
+def load_previous(path: Path, amount: int | None = None) -> dict:
+    """같은 기준 금액으로 돌린 지난 실행. 금액이 다른 실행끼리 비교하지 않는다."""
     if not path.exists():
         return {}
     with path.open(encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
+    if amount:
+        runs = {r["run_at"] for r in rows if _amount(r) == amount}
+        rows = [r for r in rows if r["run_at"] in runs]
     if not rows:
         return {}
     last = rows[-1]["run_at"]
@@ -24,12 +36,12 @@ def load_previous(path: Path) -> dict:
     return {"run_at": last, "rates": rates, "best": best}
 
 
-def series(path: Path, days: int = 30) -> dict:
-    """업체별 최근 실행들의 대표 수령액(차트용)."""
+def series(path: Path, days: int = 30, amount: int | None = None) -> dict:
+    """업체별 최근 실행들의 대표 수령액(차트용). 기준 금액이 같은 실행만 쓴다."""
     if not path.exists():
         return {}
     with path.open(encoding="utf-8") as f:
-        rows = [r for r in csv.DictReader(f) if r["rank"] and r["kind"] == "live"]
+        rows = [r for r in csv.DictReader(f) if r["rank"] and r["kind"] == "live" and (not amount or _amount(r) == amount)]
     out = {}
     for r in rows:
         out.setdefault(r["provider"], []).append((r["run_at"], int(float(r["normalized_uzs"]))))

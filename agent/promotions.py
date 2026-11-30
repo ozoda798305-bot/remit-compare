@@ -4,6 +4,7 @@
 AI가 지어낸 혜택을 막기 위해, 근거 문장이 원문에 그대로 있는지 코드로 대조한다.
 """
 import json
+import re
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -36,8 +37,12 @@ JSON으로만 답한다:
   "new_customer_only": true | false | null,
   "uzbekistan": true | false | null,
   "valid_until": "YYYY-MM-DD" 또는 null,
-  "evidence": "원문에서 글자 그대로 복사한 근거 문장(번역 금지, 80자 이내)"
+  "evidence": "원문에서 글자 그대로 복사한 근거 문장(번역 금지, 80자 이내)",
+  "period_evidence": "기간이 적힌 원문 글자 그대로(없으면 null)",
+  "target_evidence": "대상(신규·기존 고객, 나라)이 적힌 원문 글자 그대로(없으면 null)",
+  "condition_evidence": "조건(최소 금액, 횟수 등)이 적힌 원문 글자 그대로(없으면 null)"
 }}]}}
+원문에 없는 기간·대상·조건은 추측하지 말고 null 로 둔다.
 
 [글]
 {text}"""
@@ -53,11 +58,39 @@ def _page_text(ctx, url: str) -> str:
         page.close()
 
 
+def _in_text(part: str | None, text: str) -> bool:
+    part = llm.squash(part or "")
+    return len(part) >= 2 and part in llm.squash(text)
+
+
+def _date_in(iso: str, text: str) -> bool:
+    """YYYY-MM-DD 날짜가 원문에 어떤 꼴로든(2026.11.30, 11/30, 11월 30일, 30.11) 있는지."""
+    y, m, d = iso.split("-")
+    mi, di = int(m), int(d)
+    pats = [rf"{y}\s*[-./년]\s*0?{mi}\s*[-./월]\s*0?{di}", rf"(?<!\d)0?{mi}\s*[./월]\s*0?{di}(?!\d)",
+            rf"(?<!\d)0?{di}\s*[./]\s*0?{mi}(?!\d)", rf"(?<!\d)0?{mi}\s*/\s*0?{di}(?!\d)"]
+    return any(re.search(x, text) for x in pats)
+
+
 def _validate(p: dict, text: str, today: date) -> str | None:
-    """문제가 있으면 이유를, 없으면 None."""
+    """문제가 있으면 이유를, 없으면 None. 근거·기간·대상·조건이 원문과 대응해야 남긴다."""
     ev = llm.squash(p.get("evidence", ""))
     if len(ev) < 6 or ev not in llm.squash(text):
         return "근거 문장이 원문에 없음(AI가 지어냈을 수 있음)"
+    if p.get("valid_until"):
+        if not _in_text(p.get("period_evidence"), text):
+            return "기간의 근거 글자가 원문에 없음"
+        try:
+            if not _date_in(p["valid_until"], llm.squash(p["period_evidence"])):
+                return f"기간({p['valid_until']})이 근거 글자와 맞지 않음"
+        except ValueError:
+            return "기간 형식 오류"
+    if p.get("new_customer_only") is not None and not _in_text(p.get("target_evidence"), text):
+        return "대상(신규·기존 고객)의 근거 글자가 원문에 없음"
+    if p.get("conditions") and p.get("condition_evidence") and not _in_text(p.get("condition_evidence"), text):
+        return "조건의 근거 글자가 원문에 없음"
+    if p.get("value_krw") and not llm.digits_in(float(p["value_krw"]), text):
+        return f"금액({p['value_krw']}원)이 원문에 없음"
     if p.get("valid_until"):
         try:
             if date.fromisoformat(p["valid_until"]) < today:
