@@ -28,13 +28,20 @@ _INC_KO = {"security": "보안 사고", "outage": "서비스 장애·중단", "r
 _INC_UZ = {"security": "xavfsizlik hodisasi", "outage": "xizmat uzilishi", "regulator": "nazorat tekshiruvi"}
 
 
-def _incident_lines(t: dict, uzb: bool = False) -> list[str]:
+_UZ_MONTHS = ["yanvar", "fevral", "mart", "aprel", "may", "iyun", "iyul", "avgust", "sentabr", "oktabr", "noyabr", "dekabr"]
+
+
+def _incident_lines(t: dict, uzb: bool = False, short: bool = False) -> list[str]:
     out = []
     for i in t.get("incidents") or []:
         d = i["date"][5:].replace("-", "/")
         if uzb:
-            stop = " — hozir yuborib bo'lmaydi" if i.get("service_stopped") else ""
-            out.append(f"⚠️ {uz(i['provider'])}: {_INC_UZ.get(i['type'], i['type'])} ({d}, {i['source']}){stop}")
+            y, m, dd = i["date"].split("-")
+            when = f"{int(dd)}-{_UZ_MONTHS[int(m) - 1]}"
+            stop = " — hozir pul yuborib bo'lmaydi" if i.get("service_stopped") else ""
+            head = f"⚠️ {uz(i['provider'])}: {_INC_UZ.get(i['type'], i['type'])} ({when}, Koreya matbuoti: {i['source']}){stop}"
+            text = i.get("summary_uz")
+            out.append(head if short or not text else f"{head} — {text}")
         else:
             stop = " · 서비스 중단 보도" if i.get("service_stopped") else ""
             out.append(f"⚠ {i['provider']}: {_INC_KO.get(i['type'], i['type'])} 보도({d} {i['source']}){stop} - {i['summary']}")
@@ -72,6 +79,8 @@ def message_uz(t: dict, run_at: str) -> str:
         lines.append(f"Ma'lumot uchun: {uz(r['provider'])} SWIFT (taxminiy) — {som(r['normalized_uzs'])} so'm")
     if t["best"]:
         lines.append(f"✅ Bugun eng foydali: {uz(t['best']['provider'])}")
+    if t.get("best_note"):
+        lines.append(f"ℹ️ {uz(t['best']['provider'])} tavsiya etildi: eng yaxshi kursli kompaniyada xizmat to'xtagani haqida xabar bor")
     lines += _incident_lines(t, uzb=True)
     if t["saving"]:
         s = t["saving"]
@@ -335,7 +344,7 @@ def render_card(t: dict, run_at: str) -> str:
     best, sv = t["best"], t["saving"]
     save = f"{html.escape(uz(sv['vs']))} o'rniga +{som(sv['per_send_uzs'])} so'm" if sv else ""
     ref = "".join(f"Ma'lumot uchun: {html.escape(uz(r['provider']))} SWIFT (taxminiy) {som(r['normalized_uzs'])} so'm<br>" for r in t["reference"])
-    warn = "".join(f"<div class='gift'>{html.escape(x)}</div>" for x in _incident_lines(t, uzb=True)[:2])
+    warn = "".join(f"<div class='gift'>{html.escape(x)}</div>" for x in _incident_lines(t, uzb=True, short=True)[:2])
     promo = warn + "".join(f"<div class='gift'>🎁 {html.escape(uz(p['provider']))}: {html.escape(p['evidence'][:64])}</div>" for p in _promos(t)[:1])
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{CARD_CSS}</style></head><body><div class="c">
 <div class="t">Koreya → O'zbekiston pul o'tkazmalari</div>
