@@ -33,7 +33,11 @@ def ask_json(prompt: str, temperature: float = 0.1) -> tuple[dict, str]:
             if r.status_code == 200:
                 text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
                 text = re.sub(r"^```(?:json)?|```$", "", text.strip()).strip()
-                return json.loads(text), model
+                try:
+                    return json.loads(text), model
+                except json.JSONDecodeError as e:  # 따옴표가 섞인 원문을 옮기다 JSON이 깨지면 한 번 더 묻고, 그래도 안 되면 다음 모델로
+                    last = f"{model}: 깨진 JSON({e.msg})"
+                    continue
             last = f"{model}: HTTP {r.status_code}"
             if r.status_code in (429, 503):
                 time.sleep(3)

@@ -42,6 +42,7 @@ JSON으로만 답한다:
   "evidence_title": "근거 기사 제목을 목록에서 글자 그대로 복사",
   "date": "YYYY-MM-DD (그 기사 날짜)"
 }}]}}
+기사 제목 안의 큰따옴표는 JSON 문자열 안에서 \\" 로 적는다.
 service_stopped 는 기사 제목에 송금 서비스가 멈췄다고 적혀 있을 때만 true, 아니라고 적혀 있으면 false, 모르면 null.
 
 [뉴스 목록]
