@@ -1,14 +1,14 @@
 {
- "scanned_at": "2026-11-30T18:02:27",
- "model": "gemini-3.5-flash",
+ "scanned_at": "2026-12-02T00:57:50",
+ "model": "gemini-3.1-flash-lite",
  "promotions": [],
  "rejected": [
   {
-   "title": "추석 맞이 E9pay 현장 방문 이벤트",
+   "title": "추석 맞이 E9pay 현장 등록 이벤트",
    "type": "fee_free",
-   "benefit": "현장에서 E9pay 앱에 등록하는 고객에게 수수료 없이 송금할 수 있는 기회를 제공합니다.",
+   "benefit": "현장에서 E9pay 앱에 등록하면 수수료 없이 송금할 수 있는 기회를 제공합니다.",
    "value_krw": null,
-   "conditions": "3~4일 Kojedo 또는 5~7일 Kimhe 지역에서 현장 등록 시",
+   "conditions": "3~4일 Kojedo 또는 5~7일 Kimhe 지역 현장 방문 및 앱 등록",
    "new_customer_only": true,
    "uzbekistan": true,
    "valid_until": "2025-10-07",
@@ -18,6 +18,23 @@
    "condition_evidence": "Ro‘yxatdan o‘tganlarga",
    "provider": "E9pay",
    "source_url": "https://t.me/s/e9payuz",
+   "reason": "기간의 근거 글자가 원문에 없음"
+  },
+  {
+   "title": "추석 맞이 E9pay 현장 방문 이벤트",
+   "type": "fee_free",
+   "benefit": "현장에서 E9pay에 신규 등록하는 고객에게 수수료 없이 송금할 수 있는 기회를 제공합니다.",
+   "value_krw": null,
+   "conditions": "3~4일 Kojedo 또는 5~7일 Kimhe 지역 현장 방문 및 앱 등록",
+   "new_customer_only": true,
+   "uzbekistan": true,
+   "valid_until": "2025-10-07",
+   "evidence": "Shuningdek, bir necha marta komissiyasiz o‘tkazma qilish imkoniyati ham beriladi.",
+   "period_evidence": "3–4 Oktabr – Kojedo shahri, 5–7 Oktabr – Kimhe shahri",
+   "target_evidence": "Ro‘yxatdan o‘tganlarga",
+   "condition_evidence": "3–4 Oktabr – Kojedo shahri, 5–7 Oktabr – Kimhe shahri",
+   "provider": "E9pay",
+   "source_url": "https://t.me/s/e9pay_uzbekistan",
    "reason": "기간의 근거 글자가 원문에 없음"
   }
  ],
