@@ -1,13 +1,13 @@
 {
- "scanned_at": "2026-12-08T19:51:31",
+ "scanned_at": "2026-12-09T20:05:26",
  "model": "gemini-3.5-flash",
  "promotions": [
   {
    "title": "Holiday Lucky Draw",
    "type": "event",
-   "benefit": "추첨을 통해 경품을 제공하는 행사를 진행합니다.",
+   "benefit": "추첨을 통해 경품을 제공하는 이벤트입니다.",
    "value_krw": null,
-   "conditions": "우즈베키스탄 송금 이용 고객 대상",
+   "conditions": "이벤트 기간 내 송금 이용 시 참여 가능합니다.",
    "new_customer_only": null,
    "uzbekistan": true,
    "valid_until": "2026-12-31",
@@ -17,28 +17,10 @@
    "condition_evidence": null,
    "provider": "한패스",
    "source_url": "https://www.hanpass.com/uz/event",
-   "is_new": true
+   "is_new": false
   }
  ],
- "rejected": [
-  {
-   "title": "Chuseok bayrami munosabati bilan E9PAY maxsus sovg'alari",
-   "type": "fee_free",
-   "benefit": "현장 등록 시 수수료 없이 송금할 수 있는 기회를 제공합니다.",
-   "value_krw": null,
-   "conditions": "3~4일 Kojedo, 5~7일 Kimhe 지역 현장 방문 및 등록",
-   "new_customer_only": false,
-   "uzbekistan": true,
-   "valid_until": "2025-10-07",
-   "evidence": "Shuningdek, bir necha marta komissiyasiz o‘tkazma qilish imkoniyati ham beriladi.",
-   "period_evidence": "3–4 Oktabr – Kojedo shahri, 5–7 Oktabr – Kimhe shahri",
-   "target_evidence": "yurtdoshlarimizni E9pay ilovasidan ro‘yxatdan o‘tishga yordam berish",
-   "condition_evidence": "Ro‘yxatdan o‘tganlarga",
-   "provider": "E9pay",
-   "source_url": "https://t.me/s/e9payuz",
-   "reason": "기간의 근거 글자가 원문에 없음"
-  }
- ],
+ "rejected": [],
  "errors": [],
  "sources": [
   {
