@@ -1,13 +1,13 @@
 {
- "scanned_at": "2026-12-10T23:19:06",
- "model": "gemini-3.5-flash-lite",
+ "scanned_at": "2026-12-11T23:53:26",
+ "model": "gemini-3.5-flash",
  "promotions": [
   {
-   "title": "홀리데이 러키 드로우 (Holiday Lucky Draw)",
+   "title": "홀리데이 럭키 드로우",
    "type": "event",
-   "benefit": "홀리데이 시즌을 맞이하여 경품 추첨 이벤트를 진행합니다.",
+   "benefit": "홀리데이 럭키 드로우 이벤트에 참여하여 경품 혜택을 받을 수 있습니다.",
    "value_krw": null,
-   "conditions": "원문에 세부 참가 조건이 명시되어 있지 않습니다.",
+   "conditions": null,
    "new_customer_only": null,
    "uzbekistan": true,
    "valid_until": "2026-12-31",
@@ -20,42 +20,7 @@
    "is_new": true
   }
  ],
- "rejected": [
-  {
-   "title": "추석 맞이 현장 이벤트 수수료 무료 송금",
-   "type": "fee_free",
-   "benefit": "행사 현장에서 등록한 고객에게 몇 차례 수수료 없이 송금할 수 있는 기회를 줍니다.",
-   "value_krw": null,
-   "conditions": "추석 연휴 기간 중 지정된 도시(코제도, 김해)의 현장 방문 및 앱 등록",
-   "new_customer_only": null,
-   "uzbekistan": true,
-   "valid_until": "2025-10-07",
-   "evidence": "Shuningdek, bir necha marta komissiyasiz o‘tkazma qilish imkoniyati ham beriladi.",
-   "period_evidence": "3–4 Oktabr – Kojedo shahri\n📍 5–7 Oktabr – Kimhe shahri",
-   "target_evidence": "Ro‘yxatdan o‘tganlarga",
-   "condition_evidence": "Ro‘yxatdan o‘tganlarga E9pay logosi tushirilgan sovg‘alar taqdim etiladi. 🎁 Shuningdek, bir necha marta komissiyasiz o‘tkazma qilish imkoniyati ham beriladi.",
-   "provider": "E9pay",
-   "source_url": "https://t.me/s/e9pay_uzbekistan",
-   "reason": "기간(2025-10-07)이 근거 글자와 맞지 않음"
-  },
-  {
-   "title": "추석 맞이 현장 방문 기념품 증정",
-   "type": "event",
-   "benefit": "현장 이벤트에 참여해 앱에 등록한 사람들에게 E9pay 로고가 새겨진 기념품을 줍니다.",
-   "value_krw": null,
-   "conditions": "추석 연휴 기간 중 지정된 도시(코제도, 김해)의 현장 방문 및 앱 등록",
-   "new_customer_only": null,
-   "uzbekistan": true,
-   "valid_until": "2025-10-07",
-   "evidence": "Ro‘yxatdan o‘tganlarga E9pay logosi tushirilgan sovg‘alar taqdim etiladi.",
-   "period_evidence": "3–4 Oktabr – Kojedo shahri\n📍 5–7 Oktabr – Kimhe shahri",
-   "target_evidence": "Ro‘yxatdan o‘tganlarga",
-   "condition_evidence": "Ro‘yxatdan o‘tganlarga E9pay logosi tushirilgan sovg‘alar taqdim etiladi.",
-   "provider": "E9pay",
-   "source_url": "https://t.me/s/e9pay_uzbekistan",
-   "reason": "기간(2025-10-07)이 근거 글자와 맞지 않음"
-  }
- ],
+ "rejected": [],
  "errors": [],
  "sources": [
   {

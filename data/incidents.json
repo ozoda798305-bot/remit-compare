@@ -1,73 +1,40 @@
 {
- "scanned_at": "2026-12-10T23:21:11",
- "model": "gemini-3.5-flash-lite",
+ "scanned_at": "2026-12-11T23:54:32",
+ "model": "gemini-3.5-flash",
  "days": 14,
  "incidents": [
   {
    "type": "security",
-   "summary": "이나인페이가 해킹으로 25억 원을 탈취당해 금융감독원이 현장점검에 착수했다.",
-   "summary_uz": "E9pay xakerlik hujumiga uchrab, 25 milliard von o'g'irlandi va Moliya nazorati xizmati tekshiruv boshladi.",
+   "summary": "이나인페이가 해킹으로 인해 25억 원의 운영자금을 탈취당했습니다.",
+   "summary_uz": "E9pay kompaniyasi xakerlik hujumi natijasida 2,5 milliard von miqdoridagi operatsion mablag'idan ayrildi.",
    "service_stopped": false,
-   "evidence_title": "[단독]이나인페이 해킹, 25억원 탈취 “최대 규모” - 전자신문",
-   "date": "2026-11-27",
+   "evidence_title": "[단독]이나인페이 25억 탈취...“뱅킹 FDS 탐지 못했다” - 전자신문",
+   "date": "2026-11-30",
    "provider": "E9pay",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEdXZTVmg0WnJlV3dSSVpnRHFiWlBjenhLWHUxajJ2dThGMHFZY0M2ZlFPRWdZZ18tbkdiY29OZ0ZLelVvVGpVeWxJTEtJUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8ybzBYLVdEcDZmOVh2YzBGUWQ1QmY4cF9yNE1yMERYb2piVGFRaWRtaGhnclRKaXhSeUs0MkwtVEs3UEdUZWNiMkxwd0IxUQ?oc=5",
    "source": "전자신문"
   },
   {
-   "type": "security",
-   "summary": "금융감독원이 이나인페이의 25억원 유출을 확인했다.",
-   "summary_uz": "Moliya nazorati xizmati E9pay'dan 25 milliard von sizib chiqqanini tasdiqladi.",
-   "service_stopped": false,
-   "evidence_title": "금융감독원, 이나인페이 25억원 유출 확인… “국내 최대 규모” - Chosunbiz",
-   "date": "2026-11-27",
-   "provider": "E9pay",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZXVQZ3RXVTUzUWUzTzdxNW9XVTkxNjdBZ1lRRXc0UXdZUGFOLUUwRmRvRnZPR3RneDl2ejMtM0xpMUxzSnN5eGdTd0NZZDVSNlR1bFpIZ19HX2JlWHhkckxrVE0xU2h5VnAtOEZmZWpaMlMyQk01YVRsMExGNVBjStIBlAFBVV95cUxQMTF5NEVZNDh1VzVBeFlFOGhLclpWSjlRYlF5dUU1Yko2RnFuUjhCbVY2NkFxamt3NlhmR2FiT3ZMa0lkeC0xOHh3cnltZHJIMDBtOVRFUFF0TjdRQm4zMXVncUZJNHBfeFNOdnF5dkFSa1UzUjBodTRKMWQ1UndpZ3ZWWjNsdEY0Nnc0cnNTOUNIbHA1?oc=5",
-   "source": "Chosunbiz"
-  },
-  {
    "type": "regulator",
-   "summary": "국내 송금업체 해킹으로 25억원 피해가 발생하여 금감원이 현장점검에 착수했다.",
-   "summary_uz": "Mahalliy pul o'tkazmalari kompaniyasining xakerlik hujumiga uchrashi natijasida 25 milliard von zarar ko'rildi va Moliya nazorati xizmati joyida tekshiruv boshladi.",
+   "summary": "이나인페이의 해킹 사고와 관련하여 금융감독원이 현장점검에 착수했습니다.",
+   "summary_uz": "E9pay kompaniyasidagi xakerlik hodisasi munosabati bilan Moliyaviy nazorat xizmati (FSS) joyida tekshiruv o'tkazishni boshladi.",
    "service_stopped": false,
-   "evidence_title": "국내 송금업체 해킹으로 25억원 피해…금감원 현장점검 착수 - 연합뉴스",
-   "date": "2026-11-27",
+   "evidence_title": "상장 앞둔 이나인페이, 해킹에 발목…금감원 현장점검 나섰다 - 인사이트코리아",
+   "date": "2026-11-28",
    "provider": "E9pay",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxcHVEUDJEVW1xVEJCTExOMzlfdTJwVXFiRFdnTGtGZWd1eGFVX25YZk10bFpUWGNtYVNrTC1fdDgzMWdFVFIzekQ2S2NSY0lELUwtZVJQWFB4VHfSAWBBVV95cUxNMVpWWDlQNnNaMUhWYmtNSGdKVkt6dGxBMmtzbjR4LTFvYXZyV0FYNzJfcExURnl3OWtBZVhyS2VleklOS2I1b3lkTnVWYjFEalY0bXpiMlNFMlVRSVJOUjk?oc=5",
-   "source": "연합뉴스"
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZWXM3bFpmbE5BLWZhb3NQa3ZNQWJfYmU3aVYwME5TUEdxY0VLT29YX2NuS2c4ZnlSbWRDWndEX0dKNWlLeGRRZ3FBUlN2amdNaVEzUU1VNjJCNDFCS1BFQmhab2ZqU3VvaXBqSjljNXVndVXSAXdBVV95cUxNSUpoUmQwaUVhNGFIcUQ4djRlSmI0RFU2YU56bVo3eU5nek9neFdZRGItZnZJYTJtMWpjX1RiRHJjbGdJMjhiVjVJOUlHRWVSaVhpTmdaVURfMEtNSkVFOGV5QnNIMDl3N1k0SFpndUJRa29aV0Izaw?oc=5",
+   "source": "인사이트코리아"
   },
   {
    "type": "security",
-   "summary": "이나인페이 해킹 사고 추가 조사에서 개인정보 유출이 확인되었다.",
-   "summary_uz": "E9pay xakerlik hodisasini qo'shimcha tekshirish davomida shaxsiy ma'lumotlar sizib chiqqani aniqlandi.",
+   "summary": "해킹 사고에 대한 추가 조사 결과, 이나인페이 고객 258명의 개인정보가 유출된 것으로 확인되었습니다.",
+   "summary_uz": "Xakerlik hodisasi bo'yicha qo'shimcha tekshiruvlar natijasida E9pay mijozlarining 258 nafar shaxsiy ma'lumotlari sizib chiqqani aniqlandi.",
    "service_stopped": false,
    "evidence_title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인 - 데일리시큐",
    "date": "2026-12-04",
    "provider": "E9pay",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04VlpwYmk1Y0NQZFRhd284VXpOMkxlU01IS28wOS13VExxdlJkanZPak5Cb0lYM2t3WnA4eVVxYmZhbGlGeDZ0aG9PUkY5VE0ydlNUUDM4TFM0azNiQ2hfZUlHa3dCSlVnZ2djTg?oc=5",
    "source": "데일리시큐"
-  },
-  {
-   "type": "security",
-   "summary": "이나인페이가 해킹 사고 여파로 고객정보도 털렸다.",
-   "summary_uz": "E9pay xakerlik hodisasi oqibatida mijozlarning ma'lumotlari ham o'g'irlandi.",
-   "service_stopped": false,
-   "evidence_title": "이나인페이, 고객정보도 털려 - 서울경제",
-   "date": "2026-12-06",
-   "provider": "E9pay",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BcGRwSXlybUZLSmJFbzhiUVpBUzN6U0lSUGMzT09UbDNVZFJvS0tESklabW1MRWE2TGRwQThGODBwVGxCeVBYRU1FR1NTTXpxVHfSAVNBVV95cUxOcXlxVVlCbXJYb3FYa2dBX1ZKZ05DU3kxSndvZ3BhQ1R0SDFWblFxWENzS09uOEJOUmp1TllMZ053R2hWVmVBTXU5TlVMQzVWbmJkTQ?oc=5",
-   "source": "서울경제"
-  },
-  {
-   "type": "security",
-   "summary": "이나인페이가 25억 탈취에 이어 고객정보 유출도 확인되었다.",
-   "summary_uz": "E9pay 25 milliard von o'g'irlanishidan tashqari mijozlar ma'lumotlari sizib chiqqani ham tasdiqlandi.",
-   "service_stopped": false,
-   "evidence_title": "전혁구 이나인페이 대표, 25억 탈취 이어 고객정보 407건 유출 확인…상장 일정 보류 - CEO저널",
-   "date": "2026-12-07",
-   "provider": "E9pay",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15VnItaWVvRFlWX0RqWVBsRWVEdW5SLXh4U0pIYU0taWpYbXBmU3pUVm1XLVJGc2ZSc3hpQzc1OXBZRmhBMGF1MHZFY0xRMXZiX09Ocmc4cWhxaDAzRkRzYmNpMU9MRWPSAWtBVV95cUxPeDBsUkg0cER2c05tWVAxOXh2WTh3eGdOeng0ZjZnT2thZEZfX2c2OTJTZGM2cGtYZGhuMExOZE1CV0c1NFI4MndYakRyeVJxbkdoelRhbnZZMVcxWHE3ZDdFZmZGb2FseEF3SQ?oc=5",
-   "source": "CEO저널"
   }
  ],
  "rejected": [],
