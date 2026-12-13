@@ -1,18 +1,18 @@
 {
- "scanned_at": "2026-12-11T23:53:26",
- "model": "gemini-3.5-flash",
+ "scanned_at": "2026-12-13T22:11:16",
+ "model": "gemini-3.1-flash-lite",
  "promotions": [
   {
-   "title": "홀리데이 럭키 드로우",
+   "title": "Holiday Lucky Draw",
    "type": "event",
-   "benefit": "홀리데이 럭키 드로우 이벤트에 참여하여 경품 혜택을 받을 수 있습니다.",
+   "benefit": "연말을 맞아 경품을 증정하는 추첨 이벤트입니다.",
    "value_krw": null,
-   "conditions": null,
+   "conditions": "이벤트 기간 내 송금 이용",
    "new_customer_only": null,
    "uzbekistan": true,
    "valid_until": "2026-12-31",
    "evidence": "Holiday Lucky Draw",
-   "period_evidence": "Muddat | 2026.12.03 ~ 2026.12.31",
+   "period_evidence": "2026.12.03 ~ 2026.12.31",
    "target_evidence": null,
    "condition_evidence": null,
    "provider": "한패스",
@@ -20,7 +20,42 @@
    "is_new": true
   }
  ],
- "rejected": [],
+ "rejected": [
+  {
+   "title": "Chuseok bayrami munosabati bilan komissiyasiz o‘tkazma",
+   "type": "fee_free",
+   "benefit": "E9pay ilovasida bir necha marta komissiyasiz pul o‘tkazish imkoniyati beriladi.",
+   "value_krw": null,
+   "conditions": "3–4 Oktabr Kojedo shahri yoki 5–7 Oktabr Kimhe shahrida ro‘yxatdan o‘tish.",
+   "new_customer_only": false,
+   "uzbekistan": true,
+   "valid_until": "2025-10-07",
+   "evidence": "Shuningdek, bir necha marta komissiyasiz o‘tkazma qilish imkoniyati ham beriladi.",
+   "period_evidence": "3–4 Oktabr – Kojedo shahri, 5–7 Oktabr – Kimhe shahri",
+   "target_evidence": "Ro‘yxatdan o‘tganlarga",
+   "condition_evidence": "3–4 Oktabr – Kojedo shahri, 5–7 Oktabr – Kimhe shahri",
+   "provider": "E9pay",
+   "source_url": "https://t.me/s/e9payuz",
+   "reason": "기간의 근거 글자가 원문에 없음"
+  },
+  {
+   "title": "Chuseok bayrami munosabati bilan E9PAY sovg'alari va komissiyasiz o'tkazma",
+   "type": "fee_free",
+   "benefit": "E9pay ilovasida ro'yxatdan o'tganlarga bir necha marta komissiyasiz pul o'tkazish imkoniyati beriladi.",
+   "value_krw": null,
+   "conditions": "3-4 oktyabr Kojedo yoki 5-7 oktyabr Kimhe shaharlarida o'tkaziladigan tadbirda ro'yxatdan o'tish.",
+   "new_customer_only": false,
+   "uzbekistan": true,
+   "valid_until": "2025-10-07",
+   "evidence": "Shuningdek, bir necha marta komissiyasiz o‘tkazma qilish imkoniyati ham beriladi.",
+   "period_evidence": "3–4 Oktabr – Kojedo shahri, 5–7 Oktabr – Kimhe shahri",
+   "target_evidence": "Ro‘yxatdan o‘tganlarga",
+   "condition_evidence": "3–4 Oktabr – Kojedo shahri, 5–7 Oktabr – Kimhe shahri",
+   "provider": "E9pay",
+   "source_url": "https://t.me/s/e9pay_uzbekistan",
+   "reason": "기간의 근거 글자가 원문에 없음"
+  }
+ ],
  "errors": [],
  "sources": [
   {
