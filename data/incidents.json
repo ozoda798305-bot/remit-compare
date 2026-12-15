@@ -1,18 +1,29 @@
 {
- "scanned_at": "2026-12-14T22:54:45",
+ "scanned_at": "2026-12-16T04:32:14",
  "model": "gemini-3.1-flash-lite",
  "days": 14,
  "incidents": [
   {
    "type": "security",
-   "summary": "해킹으로 운영자금 25억 원이 탈취당하고 고객 258명의 개인정보가 유출되었습니다.",
-   "summary_uz": "E9pay xakerlik hujumiga uchradi, natijada 2,5 milliard von mablag' o'g'irlandi va 258 nafar mijozning shaxsiy ma'lumotlari sizib chiqdi.",
+   "summary": "이나인페이가 해킹으로 운영자금을 탈취당하고 추가 조사에서 258명의 개인정보 유출이 확인되었습니다.",
+   "summary_uz": "E9pay xakerlik hujumi natijasida operatsion mablag'larini yo'qotdi va qo'shimcha tekshiruvda 258 nafar mijozning shaxsiy ma'lumotlari sizdirilgani aniqlandi.",
    "service_stopped": null,
    "evidence_title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인 - 데일리시큐",
    "date": "2026-12-04",
    "provider": "E9pay",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04VlpwYmk1Y0NQZFRhd284VXpOMkxlU01IS28wOS13VExxdlJkanZPak5Cb0lYM2t3WnA4eVVxYmZhbGlGeDZ0aG9PUkY5VE0ydlNUUDM4TFM0azNiQ2hfZUlHa3dCSlVnZ2djTg?oc=5",
    "source": "데일리시큐"
+  },
+  {
+   "type": "security",
+   "summary": "이나인페이의 추가 조사 결과 고객 258명의 개인정보 유출이 확인되었습니다.",
+   "summary_uz": "E9pay-ning qo'shimcha tekshiruvida 258 nafar mijozning shaxsiy ma'lumotlari sizdirilgani aniqlandi.",
+   "service_stopped": null,
+   "evidence_title": "이나인페이, 추가 조사서 고객 258명 개인정보 유출 확인 - 비건뉴스",
+   "date": "2026-12-08",
+   "provider": "E9pay",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tU0RFRk5KZGFGYWVjeVQweGY0VTE2bHdQdWZ4Y1pjNUw1SDJYRmxVWDMxeWFxajMxeW9FZFo4TmxBV0xjTWJjejJJRnU1cl83cTRmV3h6QmpaSEJfaE5aZzN2VGFMQQ?oc=5",
+   "source": "비건뉴스"
   }
  ],
  "rejected": [],
