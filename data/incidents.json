@@ -1,12 +1,12 @@
 {
- "scanned_at": "2026-12-16T04:32:14",
- "model": "gemini-3.1-flash-lite",
+ "scanned_at": "2026-12-17T14:45:33",
+ "model": "gemini-3.5-flash",
  "days": 14,
  "incidents": [
   {
    "type": "security",
-   "summary": "이나인페이가 해킹으로 운영자금을 탈취당하고 추가 조사에서 258명의 개인정보 유출이 확인되었습니다.",
-   "summary_uz": "E9pay xakerlik hujumi natijasida operatsion mablag'larini yo'qotdi va qo'shimcha tekshiruvda 258 nafar mijozning shaxsiy ma'lumotlari sizdirilgani aniqlandi.",
+   "summary": "이나인페이가 해킹으로 인해 25억 원의 운영자금을 탈취당하고 고객 258명의 개인정보가 유출되었습니다.",
+   "summary_uz": "E9pay xakerlik hujumi natijasida 2,5 milliard von mablag'ini yo'qotdi va 258 nafar mijozning shaxsiy ma'lumotlari sizib chiqdi.",
    "service_stopped": null,
    "evidence_title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인 - 데일리시큐",
    "date": "2026-12-04",
@@ -15,15 +15,15 @@
    "source": "데일리시큐"
   },
   {
-   "type": "security",
-   "summary": "이나인페이의 추가 조사 결과 고객 258명의 개인정보 유출이 확인되었습니다.",
-   "summary_uz": "E9pay-ning qo'shimcha tekshiruvida 258 nafar mijozning shaxsiy ma'lumotlari sizdirilgani aniqlandi.",
+   "type": "regulator",
+   "summary": "이나인페이의 해킹 사고와 관련하여 금융감독원이 현장점검을 실시했습니다.",
+   "summary_uz": "Moliya nazorati xizmati (FSS) E9pay kompaniyasida sodir bo'lgan xakerlik hodisasi yuzasidan joyida tekshiruv o'tkazdi.",
    "service_stopped": null,
-   "evidence_title": "이나인페이, 추가 조사서 고객 258명 개인정보 유출 확인 - 비건뉴스",
-   "date": "2026-12-08",
+   "evidence_title": "[데이터 사건파일] 이나인페이 해킹 25억 탈취, 코스닥 상장 앞두고 금감원 현장점검 - 한국데이터경제신문",
+   "date": "2026-12-04",
    "provider": "E9pay",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tU0RFRk5KZGFGYWVjeVQweGY0VTE2bHdQdWZ4Y1pjNUw1SDJYRmxVWDMxeWFxajMxeW9FZFo4TmxBV0xjTWJjejJJRnU1cl83cTRmV3h6QmpaSEJfaE5aZzN2VGFMQQ?oc=5",
-   "source": "비건뉴스"
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6UWRFR0JCazJualhFd1FzbmdPc1JzQTNyYzBsczM2Y1RTQXdHallJbDIyLTE5RVgtcHNmaklfdmFSQnhmOXE0Q2ZlaDBOdWNvejdCQ292ZE1hd2VrLWg2N0hvcjhpWk1LdWFwc1d6R2rSAXRBVV95cUxOY2NHWkVra19OU1IzSXdNLS11RXVSUEo5NmVMSkg4cGpiaHFoTVhxZHl2YmhDX0NmWkpLM1l0dXBIVDdwbU5IRS1QQjIzMGV1eUVhSWNfblFkUGNiUjdRbFpRY1kxX0paNVBDcDlwQWxwRkc3Vw?oc=5",
+   "source": "한국데이터경제신문"
   }
  ],
  "rejected": [],
