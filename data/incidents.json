@@ -1,29 +1,51 @@
 {
- "scanned_at": "2026-12-17T14:45:33",
- "model": "gemini-3.5-flash",
+ "scanned_at": "2026-12-19T14:04:34",
+ "model": "gemini-3.1-flash-lite",
  "days": 14,
  "incidents": [
   {
    "type": "security",
-   "summary": "이나인페이가 해킹으로 인해 25억 원의 운영자금을 탈취당하고 고객 258명의 개인정보가 유출되었습니다.",
-   "summary_uz": "E9pay xakerlik hujumi natijasida 2,5 milliard von mablag'ini yo'qotdi va 258 nafar mijozning shaxsiy ma'lumotlari sizib chiqdi.",
-   "service_stopped": null,
-   "evidence_title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인 - 데일리시큐",
-   "date": "2026-12-04",
-   "provider": "E9pay",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04VlpwYmk1Y0NQZFRhd284VXpOMkxlU01IS28wOS13VExxdlJkanZPak5Cb0lYM2t3WnA4eVVxYmZhbGlGeDZ0aG9PUkY5VE0ydlNUUDM4TFM0azNiQ2hfZUlHa3dCSlVnZ2djTg?oc=5",
-   "source": "데일리시큐"
+   "summary": "한패스가 AI 해킹 공격을 받았으나 자금 피해는 없었다고 밝혔다.",
+   "summary_uz": "Hanpass AI xakerlik hujumiga uchraganini, ammo mablag'lar o'g'irlanmaganini ma'lum qildi.",
+   "service_stopped": false,
+   "evidence_title": "[더벨]한패스, AI 해킹 대응 경과 공개 \"자금 피해 없었다\" - 머니투데이",
+   "date": "2026-12-18",
+   "provider": "한패스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rbmhFLXVIWFRHWlNtY2FTS1RRNUFDajN6akJYLUZ2RkR3ZkVaZDZUdWJISlp4S1ZXNm5jd0d2b0p3aVgzczlUTXVVV2NmNjlLWVJkUlRUejI0THZEbUNEXzUzOGMwOUln0gFuQVVfeXFMUG5xODluX1I2UXhwMTJqM0JOdW42cHgzZ1J2U1VoMVlkMEdDQkVuMzRUQ3M0bHZmc1Rycm4yMmR4N2FfVEtQOWlRT1BrMnFMSTVLX3c1TUl1OHA3LVcydGU0NHBpZklCTlBmUWlQU3c?oc=5",
+   "source": "머니투데이"
   },
   {
-   "type": "regulator",
-   "summary": "이나인페이의 해킹 사고와 관련하여 금융감독원이 현장점검을 실시했습니다.",
-   "summary_uz": "Moliya nazorati xizmati (FSS) E9pay kompaniyasida sodir bo'lgan xakerlik hodisasi yuzasidan joyida tekshiruv o'tkazdi.",
+   "type": "security",
+   "summary": "이나인페이에서 해킹 사고로 인해 25억 원의 자금이 탈취되고 고객 258명의 개인정보가 유출되었습니다.",
+   "summary_uz": "E9pay patidan sodir bo'lgan xakerlik hujumi oqibatida 2,5 milliard von mablag' o'g'irlandi va 258 nafar mijozning shaxsiy ma'lumotlari sizib chiqdi.",
    "service_stopped": null,
-   "evidence_title": "[데이터 사건파일] 이나인페이 해킹 25억 탈취, 코스닥 상장 앞두고 금감원 현장점검 - 한국데이터경제신문",
-   "date": "2026-12-04",
+   "evidence_title": "이나인페이 25억 해킹 이어 258명 유출···증권신고서 수정 불가피 - 내외경제TV",
+   "date": "2026-12-06",
    "provider": "E9pay",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6UWRFR0JCazJualhFd1FzbmdPc1JzQTNyYzBsczM2Y1RTQXdHallJbDIyLTE5RVgtcHNmaklfdmFSQnhmOXE0Q2ZlaDBOdWNvejdCQ292ZE1hd2VrLWg2N0hvcjhpWk1LdWFwc1d6R2rSAXRBVV95cUxOY2NHWkVra19OU1IzSXdNLS11RXVSUEo5NmVMSkg4cGpiaHFoTVhxZHl2YmhDX0NmWkpLM1l0dXBIVDdwbU5IRS1QQjIzMGV1eUVhSWNfblFkUGNiUjdRbFpRY1kxX0paNVBDcDlwQWxwRkc3Vw?oc=5",
-   "source": "한국데이터경제신문"
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OVDhTckdQWFkyMkhETWpVMGZlVDhIU2FMVzhtRUtvQzFkSWhjR0U2M0lBS2JsRVVOSnNueHF6SXB1dTRCQ2hJamlIZVM3RlJJeTNJRkR3WFYweTlOaXZhRDF0c2tvd2R5aUpj?oc=5",
+   "source": "내외경제TV"
+  },
+  {
+   "type": "security",
+   "summary": "이나인페이가 해킹 사고로 인해 고객 258명의 개인정보가 유출되었음을 추가 조사에서 확인했습니다.",
+   "summary_uz": "E9pay o'tkazgan qo'shimcha tekshiruvlar natijasida 258 nafar mijozning shaxsiy ma'lumotlari sizib chiqqani tasdiqlandi.",
+   "service_stopped": null,
+   "evidence_title": "이나인페이, 추가 조사서 고객 258명 개인정보 유출 확인 - 비건뉴스",
+   "date": "2026-12-08",
+   "provider": "E9pay",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tU0RFRk5KZGFGYWVjeVQweGY0VTE2bHdQdWZ4Y1pjNUw1SDJYRmxVWDMxeWFxajMxeW9FZFo4TmxBV0xjTWJjejJJRnU1cl83cTRmV3h6QmpaSEJfaE5aZzN2VGFMQQ?oc=5",
+   "source": "비건뉴스"
+  },
+  {
+   "type": "security",
+   "summary": "해킹 사고로 인해 이나인페이의 기업공개(IPO) 일정이 내년 1월로 연기되었습니다.",
+   "summary_uz": "Xakerlik hodisasi tufayli E9pay kompaniyasining IPO (birja savdolariga chiqish) rejasi kelasi yilning yanvar oyiga qoldirildi.",
+   "service_stopped": null,
+   "evidence_title": "이나인페이, 해킹 여파에 IPO 일정 연기…내년 1월 상장 추진 - 뉴스포스트",
+   "date": "2026-12-09",
+   "provider": "E9pay",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yVi1SUl9LZUxqN3dHQnVKYUkzSnA3MEx2YnBxdzg4dGlGUTlHcDdHd1FQRmhXMHJ1MGlDZ19IMmFQQTJydWs5ZmQxNThyM0FfVi1tZ2ZwWWdrMDFMa0RWZWdFVTdxaE04OWc?oc=5",
+   "source": "뉴스포스트"
   }
  ],
  "rejected": [],
