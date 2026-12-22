@@ -1,23 +1,12 @@
 {
- "scanned_at": "2026-12-21T14:18:43",
+ "scanned_at": "2026-12-22T15:39:04",
  "model": "gemini-3.1-flash-lite",
  "days": 14,
  "incidents": [
   {
    "type": "security",
-   "summary": "한패스가 AI 해킹 공격을 받았으나 자금 피해는 없었다고 밝혔다.",
-   "summary_uz": "Hanpass AI xakerlik hujumiga uchradi, ammo mablag'lar o'g'irlanmaganini ma'lum qildi.",
-   "service_stopped": false,
-   "evidence_title": "[더벨]한패스, AI 해킹 대응 경과 공개 \"자금 피해 없었다\" - 머니투데이",
-   "date": "2026-12-18",
-   "provider": "한패스",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rbmhFLXVIWFRHWlNtY2FTS1RRNUFDajN6akJYLUZ2RkR3ZkVaZDZUdWJISlp4S1ZXNm5jd0d2b0p3aVgzczlUTXVVV2NmNjlLWVJkUlRUejI0THZEbUNEXzUzOGMwOUln0gFuQVVfeXFMUG5xODluX1I2UXhwMTJqM0JOdW42cHgzZ1J2U1VoMVlkMEdDQkVuMzRUQ3M0bHZmc1Rycm4yMmR4N2FfVEtQOWlRT1BrMnFMSTVLX3c1TUl1OHA3LVcydGU0NHBpZklCTlBmUWlQU3c?oc=5",
-   "source": "머니투데이"
-  },
-  {
-   "type": "security",
-   "summary": "한패스가 해킹 사고 이후 보안 체계를 강화하고 양자내성암호 도입을 검토 중이다.",
-   "summary_uz": "Hanpass xakerlik hodisasidan so'ng xavfsizlik tizimini kuchaytirmoqda va kvantga chidamli shifrlashni joriy etishni ko'rib chiqmoqda.",
+   "summary": "한패스가 해킹 사고를 겪은 후 보안 체계를 강화하고 양자내성암호 도입을 검토하고 있습니다.",
+   "summary_uz": "Hanpass kuchaytirilgan xavfsizlik tizimlarini joriy etmoqda va xakerlik hujumidan keyin kvantga chidamli shifrlashni ko'rib chiqmoqda.",
    "service_stopped": null,
    "evidence_title": "한패스, 해킹 사고 후 보안체계 강화…“양자내성암호 도입 검토” - 팍스경제TV",
    "date": "2026-12-18",
@@ -27,19 +16,19 @@
   },
   {
    "type": "security",
-   "summary": "이나인페이에서 해킹 사고가 발생하여 25억 원의 자금이 회수되었으며 고객 258명의 개인정보가 유출되었습니다.",
-   "summary_uz": "E9pay boshdan kechirgan xakerlik hujumi natijasida 2,5 milliard von mablag' o'g'irlangan va 258 nafar mijozning shaxsiy ma'lumotlari sizib chiqqan.",
-   "service_stopped": null,
-   "evidence_title": "'해킹'에 IPO 연기된 이나인페이…25억 회수·개인정보 유출 '이중 부담' - 뉴스톱",
-   "date": "2026-12-10",
-   "provider": "E9pay",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nSVl0bXRheUFqUDZfV2pWQmRZU0tkY3JfYXJhbHFyamxTbWhXWktNbzlCYVVCY0hTS0F1bzVjcDhieV8tU1VmdWwxUzN6VzVwVmR1QWN5WnkzVW11WHc?oc=5",
-   "source": "뉴스톱"
+   "summary": "한패스가 AI 해킹 대응 경과를 공개하며 자금 피해는 없었다고 밝혔습니다.",
+   "summary_uz": "Hanpass AI xakerlik hujumiga qarshi kurash natijalarini e'lon qildi va hech qanday moliyaviy zarar ko'rilmaganini ma'lum qildi.",
+   "service_stopped": false,
+   "evidence_title": "[더벨]한패스, AI 해킹 대응 경과 공개 \"자금 피해 없었다\" - 머니투데이",
+   "date": "2026-12-18",
+   "provider": "한패스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rbmhFLXVIWFRHWlNtY2FTS1RRNUFDajN6akJYLUZ2RkR3ZkVaZDZUdWJISlp4S1ZXNm5jd0d2b0p3aVgzczlUTXVVV2NmNjlLWVJkUlRUejI0THZEbUNEXzUzOGMwOUln0gFuQVVfeXFMUG5xODluX1I2UXhwMTJqM0JOdW42cHgzZ1J2U1VoMVlkMEdDQkVuMzRUQ3M0bHZmc1Rycm4yMmR4N2FfVEtQOWlRT1BrMnFMSTVLX3c1TUl1OHA3LVcydGU0NHBpZklCTlBmUWlQU3c?oc=5",
+   "source": "머니투데이"
   },
   {
    "type": "security",
-   "summary": "이나인페이에 대한 추가 조사 결과 고객 258명의 개인정보가 유출된 사실이 확인되었습니다.",
-   "summary_uz": "E9pay bo'yicha o'tkazilgan qo'shimcha tekshiruvlar natijasida 258 nafar mijozning shaxsiy ma'lumotlari sizib chiqqani tasdiqlandi.",
+   "summary": "이나인페이에서 해킹 사고가 발생하여 고객 258명의 개인정보가 유출되었습니다.",
+   "summary_uz": "E9pay xavfsizlik hodisasi tufayli 258 nafar mijozning shaxsiy ma'lumotlari sizib chiqdi.",
    "service_stopped": null,
    "evidence_title": "이나인페이, 추가 조사서 고객 258명 개인정보 유출 확인 - 비건뉴스",
    "date": "2026-12-08",
