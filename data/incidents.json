@@ -1,24 +1,13 @@
 {
- "scanned_at": "2026-12-22T15:39:04",
- "model": "gemini-3.1-flash-lite",
+ "scanned_at": "2026-12-24T14:58:31",
+ "model": "gemini-3.5-flash",
  "days": 14,
  "incidents": [
   {
    "type": "security",
-   "summary": "한패스가 해킹 사고를 겪은 후 보안 체계를 강화하고 양자내성암호 도입을 검토하고 있습니다.",
-   "summary_uz": "Hanpass kuchaytirilgan xavfsizlik tizimlarini joriy etmoqda va xakerlik hujumidan keyin kvantga chidamli shifrlashni ko'rib chiqmoqda.",
-   "service_stopped": null,
-   "evidence_title": "한패스, 해킹 사고 후 보안체계 강화…“양자내성암호 도입 검토” - 팍스경제TV",
-   "date": "2026-12-18",
-   "provider": "한패스",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jR1IzdjJYXy15aUQ0MG5VZXZiUzdwblQ4MENwd1duYkRsMlI1MHgyUm54RG1rZlQ2dUo0Wjh5eEVrLXdvLXJqZktkZG9BTXl3WDctWldKQVlkVmRRSnNNeDVwOExKcms?oc=5",
-   "source": "팍스경제TV"
-  },
-  {
-   "type": "security",
    "summary": "한패스가 AI 해킹 대응 경과를 공개하며 자금 피해는 없었다고 밝혔습니다.",
-   "summary_uz": "Hanpass AI xakerlik hujumiga qarshi kurash natijalarini e'lon qildi va hech qanday moliyaviy zarar ko'rilmaganini ma'lum qildi.",
-   "service_stopped": false,
+   "summary_uz": "Hanpass AI xakerlik hujumiga javob berish jarayonini oshkor qildi va hech qanday mablag' zarari bo'lmaganini bildirdi.",
+   "service_stopped": null,
    "evidence_title": "[더벨]한패스, AI 해킹 대응 경과 공개 \"자금 피해 없었다\" - 머니투데이",
    "date": "2026-12-18",
    "provider": "한패스",
@@ -27,14 +16,36 @@
   },
   {
    "type": "security",
-   "summary": "이나인페이에서 해킹 사고가 발생하여 고객 258명의 개인정보가 유출되었습니다.",
-   "summary_uz": "E9pay xavfsizlik hodisasi tufayli 258 nafar mijozning shaxsiy ma'lumotlari sizib chiqdi.",
+   "summary": "이나인페이가 해킹 사고로 인해 개인정보 유출과 25억 원 회수 부담을 안게 되었습니다.",
+   "summary_uz": "E9pay xaking hodisasi sababli shaxsiy ma'lumotlar sizib chiqishi va 25 milliard vonni qaytarish yukiga duch keldi.",
    "service_stopped": null,
-   "evidence_title": "이나인페이, 추가 조사서 고객 258명 개인정보 유출 확인 - 비건뉴스",
-   "date": "2026-12-08",
+   "evidence_title": "'해킹'에 IPO 연기된 이나인페이…25억 회수·개인정보 유출 '이중 부담' - 뉴스톱",
+   "date": "2026-12-10",
    "provider": "E9pay",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tU0RFRk5KZGFGYWVjeVQweGY0VTE2bHdQdWZ4Y1pjNUw1SDJYRmxVWDMxeWFxajMxeW9FZFo4TmxBV0xjTWJjejJJRnU1cl83cTRmV3h6QmpaSEJfaE5aZzN2VGFMQQ?oc=5",
-   "source": "비건뉴스"
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nSVl0bXRheUFqUDZfV2pWQmRZU0tkY3JfYXJhbHFyamxTbWhXWktNbzlCYVVCY0hTS0F1bzVjcDhieV8tU1VmdWwxUzN6VzVwVmR1QWN5WnkzVW11WHc?oc=5",
+   "source": "뉴스톱"
+  },
+  {
+   "type": "security",
+   "summary": "이나인페이가 해킹 사고 발생으로 인해 기업공개(IPO)를 내년 1월로 연기했습니다.",
+   "summary_uz": "E9pay xaking hodisasi sababli dastlabki ommaviy taklifni (IPO) yanvar oyiga qoldirdi.",
+   "service_stopped": null,
+   "evidence_title": "이나인페이, 해킹 사고에 IPO 1월로 연기 - AMEET MEDIA",
+   "date": "2026-12-13",
+   "provider": "E9pay",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Pb0xLNVFvaWxKOVl6b3JydXRzS2M5QkJZUWNlYkhwWmVja0VyS19VbFlWQ2VndWxaOVIxcnhjQnpseUMxR2hoOHhNNTdMNER4eFNlc2RlS1had2V1SVZ6enVpa3laUnVRSGxFNmdkeGRCTnhJRWpF?oc=5",
+   "source": "AMEET MEDIA"
+  },
+  {
+   "type": "security",
+   "summary": "이나인페이의 개인정보 유출 사실이 뒤늦게 확인되며 준법 리스크가 불거졌습니다.",
+   "summary_uz": "E9pay kompaniyasida shaxsiy ma'lumotlar sizib chiqqani tasdiqlanib, muvofiqlik xatarlari kelib chiqmoqda.",
+   "service_stopped": null,
+   "evidence_title": "개인정보 유출 '없다'에서 '있다'로…준법 리스크 줄줄이 - 톱데일리",
+   "date": "2026-12-18",
+   "provider": "E9pay",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hWThnWmw2VjNzOVpKUWtqdnhaZi1BZDNHcW16UnRPM3VqdlltNjBkU3RpYXN5SU8tdmNxa0FRQXZqc2FjaG9WUGhzQkg4RDNy?oc=5",
+   "source": "톱데일리"
   }
  ],
  "rejected": [],
